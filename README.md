@@ -1,2 +1,2 @@
-# Lean-
+# Lean
 Some Lean projects
